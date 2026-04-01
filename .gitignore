@@ -1,0 +1,20 @@
+# Security
+.env
+
+# Python Virtual Environment
+venv/
+__pycache__/
+
+# Audio & Media Files (Don't upload heavy files)
+tracks/
+output/
+*.mp3
+*.wav
+*.jpg
+*.jpeg
+*.png
+*_segments.json
+
+# Exclude temp files but KEEP our Lottie animations
+!music_anim.json
+!robot_anim.json
